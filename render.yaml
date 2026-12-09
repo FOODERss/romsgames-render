@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: romsgames-render
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
